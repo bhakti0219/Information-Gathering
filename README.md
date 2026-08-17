@@ -4,6 +4,30 @@ A cybersecurity project demonstraighting information gathering (Reconnaissance)
 # Introduction
 Reconnaissance is the process of collecting information about a target before performing security testing. It is an important first step in cybersecurity.
 
+The main objective is to understand the target's externally visible attack surface.
+
+Information that can be gathered
+
+Domain names
+
+IP addresses
+
+DNS records
+
+Nameservers
+
+Mail servers
+
+Subdomains
+
+Open ports
+
+Running services
+
+Web technologies
+
+Publicly available information
+
 ## Types of Reconnaissance
 Reconnaissance is mainly divided into two types:
 

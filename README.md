@@ -72,12 +72,8 @@ nmap <TARGET-IP>
 
 ## 🛠️ Passive vs Active
 
-Passive| Active
-No direct interaction| Direct interaction
-Lower chance of detection| Higher chance of detection
-WHOIS| Nmap
-Shodan| Dig
-theHarvester| WhatWeb
+<img width="951" height="838" alt="passive-vs-active" src="https://github.com/user-attachments/assets/855943b7-bdd2-4003-a5d7-ef288aba1b9c" />
+
 
 ## 🎯 Objective
 

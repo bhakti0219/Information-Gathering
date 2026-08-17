@@ -46,7 +46,7 @@ nmap <TARGET-IP>
 
 <img width="837" height="212" alt="Screenshot 2026-08-17 175427" src="https://github.com/user-attachments/assets/64a66655-8d68-40e7-9f34-54f9e3207348" />
 
-### 🛠️ Passive vs Active
+## 🛠️ Passive vs Active
 
 Passive| Active
 No direct interaction| Direct interaction
@@ -55,7 +55,7 @@ WHOIS| Nmap
 Shodan| Dig
 theHarvester| WhatWeb
 
-### 🎯 Objective
+## 🎯 Objective
 
 The objective of reconnaissance is to identify:
 
@@ -66,7 +66,7 @@ The objective of reconnaissance is to identify:
 - Running services
 - Web technologies
 
-### 🏁 Conclusion
+## 🏁 Conclusion
 
 This project demonstrates the basic concepts of Information Gathering, Passive Reconnaissance, Active Reconnaissance, and commonly used reconnaissance tools.
 

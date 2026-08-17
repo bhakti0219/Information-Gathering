@@ -72,8 +72,7 @@ nmap <TARGET-IP>
 
 ## 🛠️ Passive vs Active
 
-<img width="951" height="838" alt="passive-vs-active" src="https://github.com/user-attachments/assets/855943b7-bdd2-4003-a5d7-ef288aba1b9c" />
-
+<img width="1016" height="915" alt="1000134497" src="https://github.com/user-attachments/assets/43e79ae1-4ca3-459e-b1ee-7514a16f9a13" />
 
 ## 🎯 Objective
 

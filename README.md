@@ -39,15 +39,11 @@ Collecting information without directly interacting with the target system.
 
 Tools:
 
-WHOIS
-
-Google / Bing
-
-Shodan
-
-theHarvester
-
-crt.sh
+- WHOIS
+- Google / Bing
+- Shodan
+- theHarvester
+- crt.sh
 
 Example:
 
@@ -130,8 +126,6 @@ The objective of reconnaissance is to identify:
 - Web technologies
 
 ## 🏁 Conclusion
-
-This project demonstrates the basic concepts of Information Gathering, Passive Reconnaissance, Active Reconnaissance, and commonly used reconnaissance tools.
 
 This project demonstrates the basic concepts of Information Gathering, Passive Reconnaissance, Active Reconnaissance, and commonly used reconnaissance tools.
 
